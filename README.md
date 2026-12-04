@@ -4,7 +4,7 @@ Which predicate device did each 2026 FDA 510(k) clearance rest on, and which con
 
 This repository holds 529 rows read from those Summary PDFs (clearances decided January 5 to October 30, 2026) and one Python script that answers the common questions in a single run: the most cited predicates, how often ISO 10993 and IEC 60601 appear, the sterile and non sterile split, and the top product codes.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24816789.svg)](https://doi.org/10.5281/zenodo.24816789)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24816789.svg)](https://zenodo.org/records/24816789)
 
 ## Run it
 
@@ -108,7 +108,7 @@ The data is CC BY 4.0; the code is MIT.
 ## Same data elsewhere
 
 * How the extraction works, with the pitfalls: [the write up on Dev.to](https://dev.to/specstream/extracting-predicate-devices-and-iso-10993-iec-60601-testing-standards-from-529-live-2026-fda-13j5)
-* Zenodo, permanent DOI: [10.5281/zenodo.24816789](https://doi.org/10.5281/zenodo.24816789)
+* Zenodo, permanent DOI 10.5281/zenodo.24816789: [zenodo.org/records/24816789](https://zenodo.org/records/24816789)
 * Kaggle: [FDA 510(k) Predicates and Testing Standards 2026](https://www.kaggle.com/datasets/specstream/fda-510k-predicates-standards-2026)
 
 ## Live and complete
@@ -123,4 +123,4 @@ This file is a snapshot. SpecStream keeps the full FDA device record current:
 
 ## Cite
 
-SpecStream SAS (2026). FDA 510(k) Predicate Devices and Testing Standards (2026). Zenodo. https://doi.org/10.5281/zenodo.24816789
+SpecStream SAS (2026). FDA 510(k) Predicate Devices and Testing Standards (2026). Zenodo. DOI 10.5281/zenodo.24816789, https://zenodo.org/records/24816789
